@@ -1,0 +1,1 @@
+[Release Plan](https://github.com/p-e-w/finalterm/wiki/Release-Plan)

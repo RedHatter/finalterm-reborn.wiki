@@ -20,4 +20,5 @@
 [#374](/p-e-w/finalterm/issues/374) Divided filenames.  
 [#372](/p-e-w/finalterm/issues/372) Clutter-WARNING / Clutter Text.  
 [#368](/p-e-w/finalterm/issues/368) Hidpi support.  
+[#148](/p-e-w/finalterm/issues/138) Drop-down list in ps or ls not working  
 [#89](/p-e-w/finalterm/issues/89) Make scrollbar always visible.  

@@ -20,5 +20,7 @@
 [#374](/p-e-w/finalterm/issues/374) Divided filenames.  
 [#372](/p-e-w/finalterm/issues/372) Clutter-WARNING / Clutter Text.  
 [#368](/p-e-w/finalterm/issues/368) Hidpi support.  
+[#265](/p-e-w/finalterm/issues/265) Install finalterminal on Debian Wheezy.  
+[#255](/p-e-w/finalterm/issues/255) Install fails on Ubuntu 14.04 because libcogl12 is not available  
 [#148](/p-e-w/finalterm/issues/138) Drop-down list in ps or ls not working  
 [#89](/p-e-w/finalterm/issues/89) Make scrollbar always visible.  

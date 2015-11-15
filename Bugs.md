@@ -11,3 +11,4 @@
 [#410](/p-e-w/finalterm/issues/410) Clutter not an X11 backend.  
 [#404](/p-e-w/finalterm/issues/404) libcogl12 conflicts with libclutter.  
 [#401](/p-e-w/finalterm/issues/401) Finalterm Crashing.  
+[#372](/p-e-w/finalterm/issues/372) Clutter-WARNING / Clutter Text.  

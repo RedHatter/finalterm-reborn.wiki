@@ -9,6 +9,7 @@
 [#150](/p-e-w/finalterm/issues/150) Improve performance.  
 [#112](/p-e-w/finalterm/issues/112) Hover line can clip off the side of the window.  
 [#90](/p-e-w/finalterm/issues/90) Ensure scroll distance is a multiple of character height.  
+[#57](/p-e-w/finalterm/issues/57) confirmation when close window with active processes.
 [#52](/p-e-w/finalterm/issues/52) Incorrect line wrapping.  
 [#7](/p-e-w/finalterm/issues/7) Support output selection and copy & paste.  
 

@@ -14,7 +14,7 @@
 [#7](/p-e-w/finalterm/issues/7) Support output selection and copy & paste.  
 
 # No longer applicable
-[#415](/p-e-w/finalterm/issues/415) So what's the most promising successor?
+[#415](/p-e-w/finalterm/issues/415) So what's the most promising successor?  
 [#410](/p-e-w/finalterm/issues/410) Clutter not an X11 backend.  
 [#404](/p-e-w/finalterm/issues/404) libcogl12 conflicts with libclutter.  
 [#401](/p-e-w/finalterm/issues/401) Finalterm Crashing.  

@@ -17,6 +17,7 @@
 [#415](/p-e-w/finalterm/issues/415) So what's the most promising successor?  
 [#411](/p-e-w/finalterm/issues/411) Compilation error.  
 [#410](/p-e-w/finalterm/issues/410) Clutter not an X11 backend.  
+[#408](/p-e-w/finalterm/issues/408) Build error [make].  
 [#404](/p-e-w/finalterm/issues/404) libcogl12 conflicts with libclutter.  
 [#401](/p-e-w/finalterm/issues/401) Finalterm Crashing.  
 [#374](/p-e-w/finalterm/issues/374) Divided filenames.  

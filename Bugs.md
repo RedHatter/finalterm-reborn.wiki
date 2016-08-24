@@ -20,6 +20,7 @@
 [#408](/p-e-w/finalterm/issues/408) Build error [make].  
 [#404](/p-e-w/finalterm/issues/404) libcogl12 conflicts with libclutter.  
 [#401](/p-e-w/finalterm/issues/401) Finalterm Crashing.  
+[#396](/p-e-w/finalterm/issues/396) Crash on launch (Ubuntu 14.04).  
 [#375](/p-e-w/finalterm/issues/375) Blurred text in HiDPI display.  
 [#374](/p-e-w/finalterm/issues/374) Divided filenames.  
 [#372](/p-e-w/finalterm/issues/372) Clutter-WARNING / Clutter Text.  
